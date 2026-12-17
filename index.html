@@ -2,9 +2,21 @@
 <html>
 <head>
     <title>My CTF Test</title>
+    <style>
+        form {
+            z-index: 1;
+        }
+
+        iframe {
+            z-index: 2;
+            opacity: 0.5;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello from GitHub Pages!</h1>
-    <p>My first hosted website.</p>
+    <form>
+        <button type="button">Testing clickjacking</button>
+    </form>
+    <iframe src="http://127.0.0.1:5000/monitor-transactions"></iframe>
 </body>
 </html>
